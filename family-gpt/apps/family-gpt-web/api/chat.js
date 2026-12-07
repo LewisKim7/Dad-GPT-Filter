@@ -20,7 +20,7 @@ export default async function handler(req, res) {
 
   const worker = await workerOnline();
   if (!worker.online) {
-    const reason = worker.status?.modelAvailable === false ? "GPT-5.6 Sol을 현재 ChatGPT 계정에서 사용할 수 없습니다." : "유찬 PC의 ChatGPT worker가 오프라인입니다.";
+    const reason = worker.status?.modelAvailable === false ? "GPT-5.6 Sol을 현재 ChatGPT 계정에서 사용할 수 없습니다." : "yckim PC의 ChatGPT worker가 오프라인입니다.";
     return res.status(503).json({ error: reason });
   }
 
